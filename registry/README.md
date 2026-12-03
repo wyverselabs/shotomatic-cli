@@ -79,6 +79,6 @@ opencode mcp add shotomatic -- npx -y shotomatic mcp
 code --add-mcp '{"name":"shotomatic","type":"stdio","command":"npx","args":["-y","shotomatic","mcp"]}'
 ```
 
-The generic `mcpServers` JSON above also fits Cline, Cursor (add `"type": "stdio"`), Gemini CLI (`~/.gemini/settings.json`), JetBrains AI Assistant and Junie (`~/.junie/mcp/mcp.json`), Kiro (`~/.kiro/settings/mcp.json`), LM Studio, Qwen Code (`~/.qwen/settings.json`), Roo Code and Warp. VS Code uses `servers` with `"type": "stdio"` in `.vscode/mcp.json`, Zed uses `context_servers`, Continue uses a YAML file in `.continue/mcpServers/`, and Goose takes the command `npx -y shotomatic mcp` as a Standard IO extension. See the README's "Other MCP clients" section for locations.
+The generic `mcpServers` JSON above also fits Cline, Cursor (add `"type": "stdio"`), Gemini CLI (`~/.gemini/settings.json`), Google Antigravity (`~/.gemini/config/mcp_config.json`), JetBrains AI Assistant and Junie (`~/.junie/mcp/mcp.json`), Kiro (`~/.kiro/settings/mcp.json`), LM Studio, Qwen Code (`~/.qwen/settings.json`), Roo Code and Warp. VS Code uses `servers` with `"type": "stdio"` in `.vscode/mcp.json`, Zed uses `context_servers`, Continue uses a YAML file in `.continue/mcpServers/`, and Goose takes the command `npx -y shotomatic mcp` as a Standard IO extension. See the README's "Other MCP clients" section for locations.
 
 Before the first use: open Shotomatic, go to Settings > AI agents, turn on "Let AI agents use Shotomatic", and click Allow on the approval card when the agent first connects.

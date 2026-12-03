@@ -65,6 +65,7 @@ Add the same `mcpServers` entry as Claude Desktop (above) to the file or screen 
 | Cline | MCP Servers icon > Configure > Configure MCP Servers (CLI: `~/.cline/data/settings/cline_mcp_settings.json`) |
 | Cursor | `~/.cursor/mcp.json` or `.cursor/mcp.json`; add `"type": "stdio"` |
 | Gemini CLI | `~/.gemini/settings.json` or `.gemini/settings.json` (stdio servers connect only in a trusted folder) |
+| Google Antigravity | `~/.gemini/config/mcp_config.json`, shared by the app and `agy` (Customizations > Installed > MCP Servers copies the path); quit and reopen Antigravity to load it (docs checked 2026-12-03) |
 | JetBrains AI Assistant | Settings > Tools > AI Assistant > Model Context Protocol (MCP) > Add |
 | Junie | `~/.junie/mcp/mcp.json` or `.junie/mcp/mcp.json` |
 | Kiro | `~/.kiro/settings/mcp.json` or `.kiro/settings/mcp.json` |
