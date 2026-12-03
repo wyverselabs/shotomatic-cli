@@ -3,7 +3,7 @@
   "name": "io.github.wyverselabs/shotomatic",
   "title": "Shotomatic",
   "description": "Capture screenshots, websites and click-by-click guides in the Shotomatic app and export them.",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "websiteUrl": "https://shotomatic.com",
   "repository": {
     "url": "https://github.com/wyverselabs/shotomatic-cli",
@@ -13,7 +13,7 @@
     {
       "registryType": "npm",
       "identifier": "shotomatic",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "runtimeHint": "npx",
       "transport": {
         "type": "stdio"

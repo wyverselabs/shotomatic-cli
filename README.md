@@ -140,6 +140,7 @@ The bridge only carries MCP bytes between your client and the app's local socket
 
 - Every `0.x` release of this package works with every Shotomatic version that has AI agents support. Updating the app adds or changes tools without a new bridge release, and `npx -y shotomatic mcp` always runs the latest bridge.
 - On Windows, use `0.2.0` or later. It is the first release that installs there, and it finds both the website download and the Microsoft Store app.
+- From `0.2.1`, the bridge starts Shotomatic with `--background-launch`, so Shotomatic 1.10.6 and later opens without a window or Dock icon until you open it.
 - The MCP protocol version is negotiated between your client and the app, not by the bridge.
 - How the bridge finds the app is part of that contract: on macOS the socket at `~/Library/Application Support/<app name>/mcp/mcp.sock`; on Windows the pipe whose name the app writes, as the whole file content, to `%APPDATA%\<app name>\mcp\pipe` (website download) or `%USERPROFILE%\.shotomatic\mcp\pipe` (Microsoft Store app, stable profile only) each time it starts listening, and deletes when it stops.
 - This package follows semantic versioning. Only a change to how the bridge finds or talks to the app (the socket location or the transport) is a breaking change; it would come as a new major version, and the app would keep accepting the previous one for a transition period. If that ever happens, a table of app and bridge versions will be added here.
